@@ -690,20 +690,20 @@
   },
   {
     "run_date": "2026-12-08",
-    "data_date": "2026-12-07",
+    "data_date": "2026-12-08",
     "underlying": "RELIANCE",
     "source": "nse",
-    "spot": 1339.0,
+    "spot": 1327.1,
     "n_expiries": 2,
-    "atm_iv_30d": 0.24565262020104164,
-    "atm_iv_near": 0.24565262020104164,
-    "term_slope": 0.04404954842167422,
-    "n_violations": 6,
-    "skew_25d": -0.02059997489751403,
-    "atm_tenor_days": 22,
+    "atm_iv_30d": 0.24120580627332952,
+    "atm_iv_near": 0.24120580627332952,
+    "term_slope": 0.024000144603223722,
+    "n_violations": 9,
+    "skew_25d": -0.012573064130290162,
+    "atm_tenor_days": 21,
     "term_slope_tenor_days": [
-      22,
-      49
+      21,
+      48
     ]
   }
 ]
