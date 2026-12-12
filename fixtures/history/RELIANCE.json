@@ -741,5 +741,23 @@
       18,
       45
     ]
+  },
+  {
+    "run_date": "2026-12-12",
+    "data_date": "2026-12-11",
+    "underlying": "RELIANCE",
+    "source": "nse",
+    "spot": 1284.7,
+    "n_expiries": 2,
+    "atm_iv_30d": 0.23259427527521348,
+    "atm_iv_near": 0.23259427527521348,
+    "term_slope": 0.03701938725300685,
+    "n_violations": 31,
+    "skew_25d": -0.02079898865284338,
+    "atm_tenor_days": 18,
+    "term_slope_tenor_days": [
+      18,
+      45
+    ]
   }
 ]

@@ -1,0 +1,2508 @@
+{
+  "underlying": "RELIANCE",
+  "spot": 1284.7,
+  "timestamp": "2026-12-11T15:45:00",
+  "source": "nse",
+  "quotes": [
+    {
+      "expiry": "2026-12-29",
+      "strike": 960.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 960.0,
+      "option_type": "PE",
+      "last_price": 0.3,
+      "bid": 0.15,
+      "ask": 0.6,
+      "open_interest": 36,
+      "volume": 5
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 980.0,
+      "option_type": "CE",
+      "last_price": 390.05,
+      "bid": 302.0,
+      "ask": 317.5,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 980.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1000.0,
+      "option_type": "CE",
+      "last_price": 295.1,
+      "bid": 285.65,
+      "ask": 295.5,
+      "open_interest": 141,
+      "volume": 35
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1000.0,
+      "option_type": "PE",
+      "last_price": 0.4,
+      "bid": 0.3,
+      "ask": 0.5,
+      "open_interest": 297,
+      "volume": 18
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1020.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1020.0,
+      "option_type": "PE",
+      "last_price": 5.15,
+      "bid": 0.15,
+      "ask": 1.65,
+      "open_interest": 13,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1040.0,
+      "option_type": "CE",
+      "last_price": 244.25,
+      "bid": 188.2,
+      "ask": 286.3,
+      "open_interest": 8,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1040.0,
+      "option_type": "PE",
+      "last_price": 0.45,
+      "bid": 0.35,
+      "ask": 0.6,
+      "open_interest": 55,
+      "volume": 2
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1050.0,
+      "option_type": "CE",
+      "last_price": 236.0,
+      "bid": 179.95,
+      "ask": 269.75,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1050.0,
+      "option_type": "PE",
+      "last_price": 0.35,
+      "bid": 0.35,
+      "ask": 0.6,
+      "open_interest": 27,
+      "volume": 11
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1060.0,
+      "option_type": "CE",
+      "last_price": 225.0,
+      "bid": 169.0,
+      "ask": 260.4,
+      "open_interest": 5,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1060.0,
+      "option_type": "PE",
+      "last_price": 0.4,
+      "bid": 0.3,
+      "ask": 1.7,
+      "open_interest": 29,
+      "volume": 15
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1070.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1070.0,
+      "option_type": "PE",
+      "last_price": 0.45,
+      "bid": 0.3,
+      "ask": 1.7,
+      "open_interest": 5,
+      "volume": 6
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1080.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1080.0,
+      "option_type": "PE",
+      "last_price": 0.35,
+      "bid": 0.3,
+      "ask": 0.5,
+      "open_interest": 85,
+      "volume": 20
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1090.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1090.0,
+      "option_type": "PE",
+      "last_price": 0.4,
+      "bid": 0.35,
+      "ask": 0.5,
+      "open_interest": 136,
+      "volume": 54
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1100.0,
+      "option_type": "CE",
+      "last_price": 191.5,
+      "bid": 184.95,
+      "ask": 195.85,
+      "open_interest": 341,
+      "volume": 9
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1100.0,
+      "option_type": "PE",
+      "last_price": 0.5,
+      "bid": 0.5,
+      "ask": 0.55,
+      "open_interest": 1194,
+      "volume": 809
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1110.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1110.0,
+      "option_type": "PE",
+      "last_price": 0.6,
+      "bid": 0.5,
+      "ask": 0.6,
+      "open_interest": 106,
+      "volume": 120
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1120.0,
+      "option_type": "CE",
+      "last_price": 164.5,
+      "bid": 164.4,
+      "ask": 220.75,
+      "open_interest": 90,
+      "volume": 1
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1120.0,
+      "option_type": "PE",
+      "last_price": 0.65,
+      "bid": 0.55,
+      "ask": 0.75,
+      "open_interest": 162,
+      "volume": 215
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1130.0,
+      "option_type": "CE",
+      "last_price": 194.65,
+      "bid": 111.75,
+      "ask": 184.3,
+      "open_interest": 9,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1130.0,
+      "option_type": "PE",
+      "last_price": 0.7,
+      "bid": 0.7,
+      "ask": 0.8,
+      "open_interest": 217,
+      "volume": 168
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1140.0,
+      "option_type": "CE",
+      "last_price": 220.0,
+      "bid": 129.1,
+      "ask": 172.4,
+      "open_interest": 27,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1140.0,
+      "option_type": "PE",
+      "last_price": 0.9,
+      "bid": 0.65,
+      "ask": 0.9,
+      "open_interest": 257,
+      "volume": 191
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1150.0,
+      "option_type": "CE",
+      "last_price": 133.05,
+      "bid": 137.75,
+      "ask": 147.85,
+      "open_interest": 47,
+      "volume": 1
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1150.0,
+      "option_type": "PE",
+      "last_price": 1.0,
+      "bid": 0.95,
+      "ask": 1.0,
+      "open_interest": 778,
+      "volume": 805
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1160.0,
+      "option_type": "CE",
+      "last_price": 136.5,
+      "bid": 122.75,
+      "ask": 134.05,
+      "open_interest": 58,
+      "volume": 7
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1160.0,
+      "option_type": "PE",
+      "last_price": 1.15,
+      "bid": 1.15,
+      "ask": 1.2,
+      "open_interest": 944,
+      "volume": 1002
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1170.0,
+      "option_type": "CE",
+      "last_price": 159.4,
+      "bid": 102.9,
+      "ask": 142.2,
+      "open_interest": 39,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1170.0,
+      "option_type": "PE",
+      "last_price": 1.5,
+      "bid": 1.45,
+      "ask": 1.5,
+      "open_interest": 598,
+      "volume": 655
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1180.0,
+      "option_type": "CE",
+      "last_price": 117.3,
+      "bid": 109.05,
+      "ask": 114.15,
+      "open_interest": 395,
+      "volume": 27
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1180.0,
+      "option_type": "PE",
+      "last_price": 1.85,
+      "bid": 1.85,
+      "ask": 1.9,
+      "open_interest": 1304,
+      "volume": 2286
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1190.0,
+      "option_type": "CE",
+      "last_price": 111.0,
+      "bid": 78.45,
+      "ask": 126.85,
+      "open_interest": 76,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1190.0,
+      "option_type": "PE",
+      "last_price": 2.35,
+      "bid": 2.35,
+      "ask": 2.4,
+      "open_interest": 710,
+      "volume": 1541
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1200.0,
+      "option_type": "CE",
+      "last_price": 93.2,
+      "bid": 92.7,
+      "ask": 93.75,
+      "open_interest": 982,
+      "volume": 781
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1200.0,
+      "option_type": "PE",
+      "last_price": 3.1,
+      "bid": 3.05,
+      "ask": 3.1,
+      "open_interest": 5405,
+      "volume": 11125
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1210.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 66.55,
+      "ask": 98.2,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1210.0,
+      "option_type": "PE",
+      "last_price": 4.05,
+      "bid": 3.95,
+      "ask": 4.05,
+      "open_interest": 827,
+      "volume": 9354
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1220.0,
+      "option_type": "CE",
+      "last_price": 75.95,
+      "bid": 75.5,
+      "ask": 75.95,
+      "open_interest": 245,
+      "volume": 264
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1220.0,
+      "option_type": "PE",
+      "last_price": 5.15,
+      "bid": 5.1,
+      "ask": 5.2,
+      "open_interest": 2060,
+      "volume": 11270
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1230.0,
+      "option_type": "CE",
+      "last_price": 68.4,
+      "bid": 66.65,
+      "ask": 67.5,
+      "open_interest": 82,
+      "volume": 211
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1230.0,
+      "option_type": "PE",
+      "last_price": 6.6,
+      "bid": 6.6,
+      "ask": 6.7,
+      "open_interest": 1585,
+      "volume": 8155
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1240.0,
+      "option_type": "CE",
+      "last_price": 59.65,
+      "bid": 58.55,
+      "ask": 59.45,
+      "open_interest": 276,
+      "volume": 531
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1240.0,
+      "option_type": "PE",
+      "last_price": 8.55,
+      "bid": 8.5,
+      "ask": 8.6,
+      "open_interest": 2284,
+      "volume": 7771
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1250.0,
+      "option_type": "CE",
+      "last_price": 51.5,
+      "bid": 51.35,
+      "ask": 51.7,
+      "open_interest": 1574,
+      "volume": 2454
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1250.0,
+      "option_type": "PE",
+      "last_price": 10.95,
+      "bid": 10.85,
+      "ask": 10.95,
+      "open_interest": 5380,
+      "volume": 12588
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1260.0,
+      "option_type": "CE",
+      "last_price": 44.55,
+      "bid": 44.05,
+      "ask": 44.6,
+      "open_interest": 850,
+      "volume": 2821
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1260.0,
+      "option_type": "PE",
+      "last_price": 13.7,
+      "bid": 13.8,
+      "ask": 13.85,
+      "open_interest": 3582,
+      "volume": 10018
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1270.0,
+      "option_type": "CE",
+      "last_price": 38.05,
+      "bid": 37.9,
+      "ask": 38.05,
+      "open_interest": 849,
+      "volume": 5259
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1270.0,
+      "option_type": "PE",
+      "last_price": 17.35,
+      "bid": 17.2,
+      "ask": 17.4,
+      "open_interest": 2982,
+      "volume": 11002
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1280.0,
+      "option_type": "CE",
+      "last_price": 32.3,
+      "bid": 32.05,
+      "ask": 32.2,
+      "open_interest": 4576,
+      "volume": 25154
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1280.0,
+      "option_type": "PE",
+      "last_price": 21.3,
+      "bid": 21.3,
+      "ask": 21.5,
+      "open_interest": 4287,
+      "volume": 19129
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1290.0,
+      "option_type": "CE",
+      "last_price": 27.0,
+      "bid": 26.85,
+      "ask": 27.0,
+      "open_interest": 3777,
+      "volume": 24123
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1290.0,
+      "option_type": "PE",
+      "last_price": 26.2,
+      "bid": 26.05,
+      "ask": 26.3,
+      "open_interest": 4272,
+      "volume": 9833
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1300.0,
+      "option_type": "CE",
+      "last_price": 22.45,
+      "bid": 22.45,
+      "ask": 22.5,
+      "open_interest": 20225,
+      "volume": 49416
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1300.0,
+      "option_type": "PE",
+      "last_price": 31.5,
+      "bid": 31.65,
+      "ask": 31.85,
+      "open_interest": 9122,
+      "volume": 11605
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1310.0,
+      "option_type": "CE",
+      "last_price": 18.6,
+      "bid": 18.5,
+      "ask": 18.65,
+      "open_interest": 3563,
+      "volume": 12894
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1310.0,
+      "option_type": "PE",
+      "last_price": 37.85,
+      "bid": 37.65,
+      "ask": 38.0,
+      "open_interest": 1537,
+      "volume": 2480
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1320.0,
+      "option_type": "CE",
+      "last_price": 15.4,
+      "bid": 15.35,
+      "ask": 15.45,
+      "open_interest": 8691,
+      "volume": 18876
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1320.0,
+      "option_type": "PE",
+      "last_price": 44.75,
+      "bid": 44.4,
+      "ask": 45.0,
+      "open_interest": 4118,
+      "volume": 2604
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1330.0,
+      "option_type": "CE",
+      "last_price": 12.7,
+      "bid": 12.6,
+      "ask": 12.7,
+      "open_interest": 8685,
+      "volume": 13428
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1330.0,
+      "option_type": "PE",
+      "last_price": 52.25,
+      "bid": 51.75,
+      "ask": 52.35,
+      "open_interest": 3219,
+      "volume": 1663
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1340.0,
+      "option_type": "CE",
+      "last_price": 10.45,
+      "bid": 10.4,
+      "ask": 10.55,
+      "open_interest": 20162,
+      "volume": 18917
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1340.0,
+      "option_type": "PE",
+      "last_price": 59.3,
+      "bid": 59.25,
+      "ask": 60.15,
+      "open_interest": 6162,
+      "volume": 1034
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1350.0,
+      "option_type": "CE",
+      "last_price": 8.6,
+      "bid": 8.6,
+      "ask": 8.7,
+      "open_interest": 34873,
+      "volume": 29266
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1350.0,
+      "option_type": "PE",
+      "last_price": 67.45,
+      "bid": 67.35,
+      "ask": 68.1,
+      "open_interest": 8695,
+      "volume": 2445
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1360.0,
+      "option_type": "CE",
+      "last_price": 7.15,
+      "bid": 7.15,
+      "ask": 7.2,
+      "open_interest": 11164,
+      "volume": 16158
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1360.0,
+      "option_type": "PE",
+      "last_price": 76.5,
+      "bid": 75.75,
+      "ask": 76.55,
+      "open_interest": 3753,
+      "volume": 786
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1370.0,
+      "option_type": "CE",
+      "last_price": 5.9,
+      "bid": 5.8,
+      "ask": 5.9,
+      "open_interest": 9825,
+      "volume": 12088
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1370.0,
+      "option_type": "PE",
+      "last_price": 85.15,
+      "bid": 84.55,
+      "ask": 85.4,
+      "open_interest": 3832,
+      "volume": 241
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1380.0,
+      "option_type": "CE",
+      "last_price": 5.0,
+      "bid": 5.0,
+      "ask": 5.05,
+      "open_interest": 14401,
+      "volume": 14990
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1380.0,
+      "option_type": "PE",
+      "last_price": 93.5,
+      "bid": 93.7,
+      "ask": 94.5,
+      "open_interest": 6802,
+      "volume": 235
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1390.0,
+      "option_type": "CE",
+      "last_price": 4.3,
+      "bid": 4.2,
+      "ask": 4.25,
+      "open_interest": 5125,
+      "volume": 6005
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1390.0,
+      "option_type": "PE",
+      "last_price": 102.3,
+      "bid": 102.7,
+      "ask": 104.2,
+      "open_interest": 2903,
+      "volume": 248
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1400.0,
+      "option_type": "CE",
+      "last_price": 3.65,
+      "bid": 3.65,
+      "ask": 3.7,
+      "open_interest": 34233,
+      "volume": 19340
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1400.0,
+      "option_type": "PE",
+      "last_price": 111.8,
+      "bid": 112.1,
+      "ask": 113.45,
+      "open_interest": 8726,
+      "volume": 463
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1410.0,
+      "option_type": "CE",
+      "last_price": 3.2,
+      "bid": 3.15,
+      "ask": 3.25,
+      "open_interest": 6979,
+      "volume": 3861
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1410.0,
+      "option_type": "PE",
+      "last_price": 117.5,
+      "bid": 121.25,
+      "ask": 122.55,
+      "open_interest": 1324,
+      "volume": 47
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1420.0,
+      "option_type": "CE",
+      "last_price": 2.7,
+      "bid": 2.65,
+      "ask": 2.7,
+      "open_interest": 6332,
+      "volume": 3513
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1420.0,
+      "option_type": "PE",
+      "last_price": 126.0,
+      "bid": 130.75,
+      "ask": 134.7,
+      "open_interest": 1525,
+      "volume": 35
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1430.0,
+      "option_type": "CE",
+      "last_price": 2.4,
+      "bid": 2.3,
+      "ask": 2.4,
+      "open_interest": 3637,
+      "volume": 2130
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1430.0,
+      "option_type": "PE",
+      "last_price": 145.95,
+      "bid": 140.2,
+      "ask": 143.1,
+      "open_interest": 752,
+      "volume": 34
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1440.0,
+      "option_type": "CE",
+      "last_price": 2.1,
+      "bid": 2.0,
+      "ask": 2.1,
+      "open_interest": 4823,
+      "volume": 1301
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1440.0,
+      "option_type": "PE",
+      "last_price": 150.0,
+      "bid": 141.9,
+      "ask": 152.55,
+      "open_interest": 638,
+      "volume": 22
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1450.0,
+      "option_type": "CE",
+      "last_price": 1.85,
+      "bid": 1.85,
+      "ask": 1.9,
+      "open_interest": 10079,
+      "volume": 5127
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1450.0,
+      "option_type": "PE",
+      "last_price": 155.3,
+      "bid": 159.6,
+      "ask": 169.5,
+      "open_interest": 1218,
+      "volume": 72
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1460.0,
+      "option_type": "CE",
+      "last_price": 1.65,
+      "bid": 1.55,
+      "ask": 1.65,
+      "open_interest": 2860,
+      "volume": 2173
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1460.0,
+      "option_type": "PE",
+      "last_price": 167.55,
+      "bid": 169.05,
+      "ask": 173.8,
+      "open_interest": 329,
+      "volume": 31
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1470.0,
+      "option_type": "CE",
+      "last_price": 1.4,
+      "bid": 1.4,
+      "ask": 1.55,
+      "open_interest": 1466,
+      "volume": 593
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1470.0,
+      "option_type": "PE",
+      "last_price": 179.0,
+      "bid": 170.75,
+      "ask": 188.85,
+      "open_interest": 101,
+      "volume": 1
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1480.0,
+      "option_type": "CE",
+      "last_price": 1.25,
+      "bid": 1.2,
+      "ask": 1.3,
+      "open_interest": 1735,
+      "volume": 1049
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1480.0,
+      "option_type": "PE",
+      "last_price": 199.35,
+      "bid": 187.6,
+      "ask": 209.6,
+      "open_interest": 449,
+      "volume": 1
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1490.0,
+      "option_type": "CE",
+      "last_price": 1.15,
+      "bid": 1.15,
+      "ask": 1.35,
+      "open_interest": 751,
+      "volume": 619
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1490.0,
+      "option_type": "PE",
+      "last_price": 200.6,
+      "bid": 190.3,
+      "ask": 208.45,
+      "open_interest": 2,
+      "volume": 3
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1500.0,
+      "option_type": "CE",
+      "last_price": 1.1,
+      "bid": 1.1,
+      "ask": 1.15,
+      "open_interest": 20872,
+      "volume": 9705
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1500.0,
+      "option_type": "PE",
+      "last_price": 204.5,
+      "bid": 207.0,
+      "ask": 210.95,
+      "open_interest": 941,
+      "volume": 99
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1510.0,
+      "option_type": "CE",
+      "last_price": 1.05,
+      "bid": 1.0,
+      "ask": 1.1,
+      "open_interest": 564,
+      "volume": 254
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1510.0,
+      "option_type": "PE",
+      "last_price": 180.65,
+      "bid": 170.4,
+      "ask": 223.35,
+      "open_interest": 8,
+      "volume": 0
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1520.0,
+      "option_type": "CE",
+      "last_price": 0.9,
+      "bid": 0.9,
+      "ask": 0.95,
+      "open_interest": 3209,
+      "volume": 1788
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1520.0,
+      "option_type": "PE",
+      "last_price": 228.0,
+      "bid": 219.65,
+      "ask": 232.35,
+      "open_interest": 3446,
+      "volume": 6
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1540.0,
+      "option_type": "CE",
+      "last_price": 0.75,
+      "bid": 0.75,
+      "ask": 0.85,
+      "open_interest": 2041,
+      "volume": 542
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1540.0,
+      "option_type": "PE",
+      "last_price": 242.1,
+      "bid": 240.1,
+      "ask": 256.1,
+      "open_interest": 1161,
+      "volume": 31
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1560.0,
+      "option_type": "CE",
+      "last_price": 0.7,
+      "bid": 0.65,
+      "ask": 0.7,
+      "open_interest": 2031,
+      "volume": 839
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1560.0,
+      "option_type": "PE",
+      "last_price": 264.0,
+      "bid": 260.05,
+      "ask": 270.85,
+      "open_interest": 428,
+      "volume": 5
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1580.0,
+      "option_type": "CE",
+      "last_price": 0.6,
+      "bid": 0.55,
+      "ask": 0.6,
+      "open_interest": 2017,
+      "volume": 948
+    },
+    {
+      "expiry": "2026-12-29",
+      "strike": 1580.0,
+      "option_type": "PE",
+      "last_price": 244.0,
+      "bid": 255.25,
+      "ask": 326.05,
+      "open_interest": 109,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 960.0,
+      "option_type": "CE",
+      "last_price": 361.65,
+      "bid": 327.6,
+      "ask": 346.45,
+      "open_interest": 31,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 960.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1000.0,
+      "option_type": "CE",
+      "last_price": 302.95,
+      "bid": 288.4,
+      "ask": 307.3,
+      "open_interest": 52,
+      "volume": 5
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1000.0,
+      "option_type": "PE",
+      "last_price": 0.7,
+      "bid": 0.6,
+      "ask": 1.3,
+      "open_interest": 19,
+      "volume": 1
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1080.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1080.0,
+      "option_type": "PE",
+      "last_price": 2.15,
+      "bid": 0.85,
+      "ask": 2.15,
+      "open_interest": 4,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1100.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 191.55,
+      "ask": 210.2,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1100.0,
+      "option_type": "PE",
+      "last_price": 2.2,
+      "bid": 2.2,
+      "ask": 2.5,
+      "open_interest": 254,
+      "volume": 115
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1120.0,
+      "option_type": "CE",
+      "last_price": 181.2,
+      "bid": 172.65,
+      "ask": 191.35,
+      "open_interest": 4,
+      "volume": 4
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1120.0,
+      "option_type": "PE",
+      "last_price": 3.15,
+      "bid": 3.25,
+      "ask": 4.0,
+      "open_interest": 169,
+      "volume": 40
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1140.0,
+      "option_type": "CE",
+      "last_price": 190.25,
+      "bid": 154.15,
+      "ask": 172.65,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1140.0,
+      "option_type": "PE",
+      "last_price": 4.3,
+      "bid": 4.05,
+      "ask": 4.95,
+      "open_interest": 171,
+      "volume": 45
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1160.0,
+      "option_type": "CE",
+      "last_price": 145.05,
+      "bid": 136.1,
+      "ask": 154.45,
+      "open_interest": 20,
+      "volume": 9
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1160.0,
+      "option_type": "PE",
+      "last_price": 6.0,
+      "bid": 5.8,
+      "ask": 6.1,
+      "open_interest": 480,
+      "volume": 143
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1170.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 127.3,
+      "ask": 145.7,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1170.0,
+      "option_type": "PE",
+      "last_price": 7.05,
+      "bid": 3.6,
+      "ask": 11.2,
+      "open_interest": 13,
+      "volume": 30
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1180.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 118.75,
+      "ask": 137.1,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1180.0,
+      "option_type": "PE",
+      "last_price": 8.25,
+      "bid": 7.35,
+      "ask": 8.5,
+      "open_interest": 267,
+      "volume": 148
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1190.0,
+      "option_type": "CE",
+      "last_price": 118.5,
+      "bid": 113.65,
+      "ask": 128.85,
+      "open_interest": 9,
+      "volume": 9
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1190.0,
+      "option_type": "PE",
+      "last_price": 12.1,
+      "bid": 5.0,
+      "ask": 10.7,
+      "open_interest": 1,
+      "volume": 1
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1200.0,
+      "option_type": "CE",
+      "last_price": 112.1,
+      "bid": 110.0,
+      "ask": 115.55,
+      "open_interest": 302,
+      "volume": 96
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1200.0,
+      "option_type": "PE",
+      "last_price": 11.6,
+      "bid": 11.5,
+      "ask": 11.65,
+      "open_interest": 2201,
+      "volume": 772
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1210.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 96.1,
+      "ask": 112.7,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1210.0,
+      "option_type": "PE",
+      "last_price": 13.5,
+      "bid": 8.2,
+      "ask": 17.9,
+      "open_interest": 47,
+      "volume": 47
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1220.0,
+      "option_type": "CE",
+      "last_price": 95.0,
+      "bid": 92.55,
+      "ask": 119.3,
+      "open_interest": 7,
+      "volume": 3
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1220.0,
+      "option_type": "PE",
+      "last_price": 16.2,
+      "bid": 15.5,
+      "ask": 16.05,
+      "open_interest": 526,
+      "volume": 189
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1230.0,
+      "option_type": "CE",
+      "last_price": 131.3,
+      "bid": 85.05,
+      "ask": 97.75,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1230.0,
+      "option_type": "PE",
+      "last_price": 18.25,
+      "bid": 16.15,
+      "ask": 20.0,
+      "open_interest": 208,
+      "volume": 96
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1240.0,
+      "option_type": "CE",
+      "last_price": 85.0,
+      "bid": 78.3,
+      "ask": 90.8,
+      "open_interest": 47,
+      "volume": 21
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1240.0,
+      "option_type": "PE",
+      "last_price": 21.0,
+      "bid": 20.7,
+      "ask": 21.3,
+      "open_interest": 374,
+      "volume": 182
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1250.0,
+      "option_type": "CE",
+      "last_price": 76.2,
+      "bid": 72.55,
+      "ask": 75.75,
+      "open_interest": 195,
+      "volume": 157
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1250.0,
+      "option_type": "PE",
+      "last_price": 24.35,
+      "bid": 23.3,
+      "ask": 24.4,
+      "open_interest": 997,
+      "volume": 675
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1260.0,
+      "option_type": "CE",
+      "last_price": 68.9,
+      "bid": 64.1,
+      "ask": 75.35,
+      "open_interest": 196,
+      "volume": 114
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1260.0,
+      "option_type": "PE",
+      "last_price": 27.9,
+      "bid": 26.8,
+      "ask": 28.15,
+      "open_interest": 443,
+      "volume": 200
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1270.0,
+      "option_type": "CE",
+      "last_price": 57.3,
+      "bid": 58.9,
+      "ask": 71.6,
+      "open_interest": 33,
+      "volume": 22
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1270.0,
+      "option_type": "PE",
+      "last_price": 31.45,
+      "bid": 30.8,
+      "ask": 33.3,
+      "open_interest": 268,
+      "volume": 261
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1280.0,
+      "option_type": "CE",
+      "last_price": 57.2,
+      "bid": 56.5,
+      "ask": 56.95,
+      "open_interest": 266,
+      "volume": 379
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1280.0,
+      "option_type": "PE",
+      "last_price": 35.9,
+      "bid": 35.15,
+      "ask": 35.95,
+      "open_interest": 913,
+      "volume": 782
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1290.0,
+      "option_type": "CE",
+      "last_price": 51.55,
+      "bid": 48.7,
+      "ask": 52.15,
+      "open_interest": 176,
+      "volume": 239
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1290.0,
+      "option_type": "PE",
+      "last_price": 40.0,
+      "bid": 39.5,
+      "ask": 40.95,
+      "open_interest": 236,
+      "volume": 203
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1300.0,
+      "option_type": "CE",
+      "last_price": 46.5,
+      "bid": 46.15,
+      "ask": 46.8,
+      "open_interest": 2425,
+      "volume": 3434
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1300.0,
+      "option_type": "PE",
+      "last_price": 45.3,
+      "bid": 45.0,
+      "ask": 46.1,
+      "open_interest": 1821,
+      "volume": 881
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1310.0,
+      "option_type": "CE",
+      "last_price": 42.8,
+      "bid": 40.35,
+      "ask": 42.65,
+      "open_interest": 52,
+      "volume": 69
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1310.0,
+      "option_type": "PE",
+      "last_price": 54.95,
+      "bid": 42.1,
+      "ask": 55.15,
+      "open_interest": 43,
+      "volume": 20
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1320.0,
+      "option_type": "CE",
+      "last_price": 38.45,
+      "bid": 37.8,
+      "ask": 39.6,
+      "open_interest": 666,
+      "volume": 540
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1320.0,
+      "option_type": "PE",
+      "last_price": 56.0,
+      "bid": 47.9,
+      "ask": 61.3,
+      "open_interest": 211,
+      "volume": 92
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1330.0,
+      "option_type": "CE",
+      "last_price": 34.0,
+      "bid": 31.3,
+      "ask": 36.95,
+      "open_interest": 299,
+      "volume": 178
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1330.0,
+      "option_type": "PE",
+      "last_price": 61.95,
+      "bid": 53.85,
+      "ask": 68.9,
+      "open_interest": 206,
+      "volume": 37
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1340.0,
+      "option_type": "CE",
+      "last_price": 31.0,
+      "bid": 30.35,
+      "ask": 31.45,
+      "open_interest": 671,
+      "volume": 196
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1340.0,
+      "option_type": "PE",
+      "last_price": 66.5,
+      "bid": 60.3,
+      "ask": 73.75,
+      "open_interest": 180,
+      "volume": 58
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1350.0,
+      "option_type": "CE",
+      "last_price": 27.65,
+      "bid": 27.6,
+      "ask": 27.9,
+      "open_interest": 1719,
+      "volume": 923
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1350.0,
+      "option_type": "PE",
+      "last_price": 76.5,
+      "bid": 75.6,
+      "ask": 79.8,
+      "open_interest": 443,
+      "volume": 73
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1360.0,
+      "option_type": "CE",
+      "last_price": 25.05,
+      "bid": 24.35,
+      "ask": 25.35,
+      "open_interest": 816,
+      "volume": 507
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1360.0,
+      "option_type": "PE",
+      "last_price": 82.8,
+      "bid": 74.1,
+      "ask": 86.7,
+      "open_interest": 406,
+      "volume": 36
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1370.0,
+      "option_type": "CE",
+      "last_price": 22.15,
+      "bid": 19.4,
+      "ask": 24.9,
+      "open_interest": 110,
+      "volume": 151
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1370.0,
+      "option_type": "PE",
+      "last_price": 61.0,
+      "bid": 81.35,
+      "ask": 99.25,
+      "open_interest": 19,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1380.0,
+      "option_type": "CE",
+      "last_price": 20.05,
+      "bid": 20.0,
+      "ask": 20.45,
+      "open_interest": 400,
+      "volume": 438
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1380.0,
+      "option_type": "PE",
+      "last_price": 97.9,
+      "bid": 97.5,
+      "ask": 102.25,
+      "open_interest": 127,
+      "volume": 25
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1390.0,
+      "option_type": "CE",
+      "last_price": 17.35,
+      "bid": 17.4,
+      "ask": 21.95,
+      "open_interest": 218,
+      "volume": 357
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1390.0,
+      "option_type": "PE",
+      "last_price": 109.95,
+      "bid": 73.0,
+      "ask": 116.05,
+      "open_interest": 29,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1400.0,
+      "option_type": "CE",
+      "last_price": 16.15,
+      "bid": 16.0,
+      "ask": 16.2,
+      "open_interest": 10365,
+      "volume": 5530
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1400.0,
+      "option_type": "PE",
+      "last_price": 112.6,
+      "bid": 113.05,
+      "ask": 116.05,
+      "open_interest": 655,
+      "volume": 64
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1410.0,
+      "option_type": "CE",
+      "last_price": 14.25,
+      "bid": 11.0,
+      "ask": 14.6,
+      "open_interest": 246,
+      "volume": 274
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1410.0,
+      "option_type": "PE",
+      "last_price": 125.7,
+      "bid": 80.5,
+      "ask": 145.5,
+      "open_interest": 116,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1420.0,
+      "option_type": "CE",
+      "last_price": 12.6,
+      "bid": 12.65,
+      "ask": 12.85,
+      "open_interest": 342,
+      "volume": 391
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1420.0,
+      "option_type": "PE",
+      "last_price": 100.75,
+      "bid": 120.9,
+      "ask": 139.0,
+      "open_interest": 60,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1430.0,
+      "option_type": "CE",
+      "last_price": 11.4,
+      "bid": 9.8,
+      "ask": 12.1,
+      "open_interest": 135,
+      "volume": 219
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1430.0,
+      "option_type": "PE",
+      "last_price": 104.6,
+      "bid": 129.4,
+      "ask": 147.55,
+      "open_interest": 63,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1440.0,
+      "option_type": "CE",
+      "last_price": 10.1,
+      "bid": 10.1,
+      "ask": 13.95,
+      "open_interest": 416,
+      "volume": 324
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1440.0,
+      "option_type": "PE",
+      "last_price": 116.35,
+      "bid": 138.0,
+      "ask": 156.15,
+      "open_interest": 35,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1450.0,
+      "option_type": "CE",
+      "last_price": 9.0,
+      "bid": 8.95,
+      "ask": 9.15,
+      "open_interest": 1947,
+      "volume": 892
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1450.0,
+      "option_type": "PE",
+      "last_price": 125.05,
+      "bid": 146.75,
+      "ask": 164.9,
+      "open_interest": 78,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1460.0,
+      "option_type": "CE",
+      "last_price": 8.15,
+      "bid": 5.3,
+      "ask": 8.8,
+      "open_interest": 347,
+      "volume": 334
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1460.0,
+      "option_type": "PE",
+      "last_price": 116.6,
+      "bid": 155.75,
+      "ask": 173.9,
+      "open_interest": 22,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1470.0,
+      "option_type": "CE",
+      "last_price": 7.3,
+      "bid": 4.25,
+      "ask": 9.7,
+      "open_interest": 76,
+      "volume": 236
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1470.0,
+      "option_type": "PE",
+      "last_price": 141.0,
+      "bid": 164.75,
+      "ask": 182.95,
+      "open_interest": 4,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1480.0,
+      "option_type": "CE",
+      "last_price": 6.55,
+      "bid": 6.05,
+      "ask": 6.85,
+      "open_interest": 320,
+      "volume": 357
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1480.0,
+      "option_type": "PE",
+      "last_price": 181.75,
+      "bid": 173.95,
+      "ask": 192.2,
+      "open_interest": 44,
+      "volume": 4
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1490.0,
+      "option_type": "CE",
+      "last_price": 6.1,
+      "bid": 4.6,
+      "ask": 8.75,
+      "open_interest": 274,
+      "volume": 275
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1490.0,
+      "option_type": "PE",
+      "last_price": 120.6,
+      "bid": 183.15,
+      "ask": 201.35,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1500.0,
+      "option_type": "CE",
+      "last_price": 5.7,
+      "bid": 5.55,
+      "ask": 5.75,
+      "open_interest": 2014,
+      "volume": 945
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1500.0,
+      "option_type": "PE",
+      "last_price": 201.7,
+      "bid": 199.75,
+      "ask": 206.45,
+      "open_interest": 81,
+      "volume": 6
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1510.0,
+      "option_type": "CE",
+      "last_price": 5.2,
+      "bid": 2.45,
+      "ask": 5.3,
+      "open_interest": 96,
+      "volume": 99
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1510.0,
+      "option_type": "PE",
+      "last_price": 211.95,
+      "bid": 201.9,
+      "ask": 220.1,
+      "open_interest": 2,
+      "volume": 1
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1520.0,
+      "option_type": "CE",
+      "last_price": 4.6,
+      "bid": 4.0,
+      "ask": 4.75,
+      "open_interest": 307,
+      "volume": 147
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1520.0,
+      "option_type": "PE",
+      "last_price": 215.0,
+      "bid": 217.1,
+      "ask": 222.9,
+      "open_interest": 573,
+      "volume": 75
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1540.0,
+      "option_type": "CE",
+      "last_price": 3.65,
+      "bid": 1.7,
+      "ask": 6.55,
+      "open_interest": 193,
+      "volume": 58
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1540.0,
+      "option_type": "PE",
+      "last_price": 238.0,
+      "bid": 230.15,
+      "ask": 248.35,
+      "open_interest": 13,
+      "volume": 14
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1560.0,
+      "option_type": "CE",
+      "last_price": 3.0,
+      "bid": 2.95,
+      "ask": 3.5,
+      "open_interest": 572,
+      "volume": 129
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1560.0,
+      "option_type": "PE",
+      "last_price": 267.65,
+      "bid": 249.15,
+      "ask": 267.35,
+      "open_interest": 16,
+      "volume": 3
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1580.0,
+      "option_type": "CE",
+      "last_price": 2.5,
+      "bid": 2.25,
+      "ask": 2.45,
+      "open_interest": 348,
+      "volume": 137
+    },
+    {
+      "expiry": "2027-01-25",
+      "strike": 1580.0,
+      "option_type": "PE",
+      "last_price": 278.25,
+      "bid": 268.25,
+      "ask": 286.55,
+      "open_interest": 13,
+      "volume": 7
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1080.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1080.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 1.8,
+      "ask": 6.9,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1120.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1120.0,
+      "option_type": "PE",
+      "last_price": 6.5,
+      "bid": 4.75,
+      "ask": 7.0,
+      "open_interest": 41,
+      "volume": 4
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1160.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1160.0,
+      "option_type": "PE",
+      "last_price": 10.5,
+      "bid": 9.45,
+      "ask": 11.8,
+      "open_interest": 105,
+      "volume": 18
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1180.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1180.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 11.5,
+      "ask": 17.7,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1200.0,
+      "option_type": "CE",
+      "last_price": 125.0,
+      "bid": 90.2,
+      "ask": 133.0,
+      "open_interest": 8,
+      "volume": 10
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1200.0,
+      "option_type": "PE",
+      "last_price": 18.55,
+      "bid": 17.75,
+      "ask": 18.5,
+      "open_interest": 219,
+      "volume": 96
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1220.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1220.0,
+      "option_type": "PE",
+      "last_price": 20.0,
+      "bid": 19.5,
+      "ask": 0.0,
+      "open_interest": 3,
+      "volume": 3
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1240.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1240.0,
+      "option_type": "PE",
+      "last_price": 27.6,
+      "bid": 28.35,
+      "ask": 34.3,
+      "open_interest": 10,
+      "volume": 10
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1260.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1260.0,
+      "option_type": "PE",
+      "last_price": 36.9,
+      "bid": 35.0,
+      "ask": 36.2,
+      "open_interest": 80,
+      "volume": 15
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1280.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 42.5,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1280.0,
+      "option_type": "PE",
+      "last_price": 45.9,
+      "bid": 43.45,
+      "ask": 46.9,
+      "open_interest": 66,
+      "volume": 8
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1300.0,
+      "option_type": "CE",
+      "last_price": 65.15,
+      "bid": 64.15,
+      "ask": 65.55,
+      "open_interest": 84,
+      "volume": 121
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1300.0,
+      "option_type": "PE",
+      "last_price": 53.5,
+      "bid": 53.3,
+      "ask": 54.0,
+      "open_interest": 387,
+      "volume": 90
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1320.0,
+      "option_type": "CE",
+      "last_price": 57.2,
+      "bid": 37.55,
+      "ask": 62.85,
+      "open_interest": 13,
+      "volume": 10
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1320.0,
+      "option_type": "PE",
+      "last_price": 49.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 38,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1340.0,
+      "option_type": "CE",
+      "last_price": 48.7,
+      "bid": 46.3,
+      "ask": 48.1,
+      "open_interest": 304,
+      "volume": 101
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1340.0,
+      "option_type": "PE",
+      "last_price": 75.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 2,
+      "volume": 2
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1360.0,
+      "option_type": "CE",
+      "last_price": 41.7,
+      "bid": 25.05,
+      "ask": 0.0,
+      "open_interest": 2,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1360.0,
+      "option_type": "PE",
+      "last_price": 88.0,
+      "bid": 80.0,
+      "ask": 90.05,
+      "open_interest": 25,
+      "volume": 12
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1380.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 22.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1380.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1400.0,
+      "option_type": "CE",
+      "last_price": 29.05,
+      "bid": 28.8,
+      "ask": 29.0,
+      "open_interest": 1096,
+      "volume": 376
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1400.0,
+      "option_type": "PE",
+      "last_price": 124.5,
+      "bid": 85.05,
+      "ask": 0.0,
+      "open_interest": 26,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1420.0,
+      "option_type": "CE",
+      "last_price": 50.0,
+      "bid": 17.4,
+      "ask": 37.8,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1420.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1440.0,
+      "option_type": "CE",
+      "last_price": 19.8,
+      "bid": 19.7,
+      "ask": 21.6,
+      "open_interest": 80,
+      "volume": 31
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1440.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1460.0,
+      "option_type": "CE",
+      "last_price": 18.0,
+      "bid": 11.1,
+      "ask": 0.0,
+      "open_interest": 2,
+      "volume": 1
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1460.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1480.0,
+      "option_type": "CE",
+      "last_price": 0.0,
+      "bid": 8.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1480.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1500.0,
+      "option_type": "CE",
+      "last_price": 11.6,
+      "bid": 11.5,
+      "ask": 12.5,
+      "open_interest": 220,
+      "volume": 84
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1500.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1520.0,
+      "option_type": "CE",
+      "last_price": 11.5,
+      "bid": 7.05,
+      "ask": 0.0,
+      "open_interest": 15,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1520.0,
+      "option_type": "PE",
+      "last_price": 0.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 0,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1560.0,
+      "option_type": "CE",
+      "last_price": 7.05,
+      "bid": 6.7,
+      "ask": 8.0,
+      "open_interest": 576,
+      "volume": 40
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1560.0,
+      "option_type": "PE",
+      "last_price": 196.0,
+      "bid": 0.0,
+      "ask": 0.0,
+      "open_interest": 1,
+      "volume": 0
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1600.0,
+      "option_type": "CE",
+      "last_price": 5.05,
+      "bid": 4.5,
+      "ask": 5.35,
+      "open_interest": 118,
+      "volume": 22
+    },
+    {
+      "expiry": "2027-02-23",
+      "strike": 1600.0,
+      "option_type": "PE",
+      "last_price": 284.0,
+      "bid": 0.0,
+      "ask": 350.0,
+      "open_interest": 181,
+      "volume": 79
+    }
+  ]
+}
