@@ -969,5 +969,20 @@
     "skew_25d": 0.013101892615888372,
     "atm_tenor_days": 26,
     "term_slope_tenor_days": null
+  },
+  {
+    "run_date": "2026-12-31",
+    "data_date": "2026-12-31",
+    "underlying": "RELIANCE",
+    "source": "nse",
+    "spot": 1231.0,
+    "n_expiries": 1,
+    "atm_iv_30d": 0.23750930801793937,
+    "atm_iv_near": 0.23750930801793937,
+    "term_slope": null,
+    "n_violations": 9,
+    "skew_25d": 0.038825766056218985,
+    "atm_tenor_days": 25,
+    "term_slope_tenor_days": null
   }
 ]
